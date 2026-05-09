@@ -4,7 +4,7 @@ DocMind AI is an AI-powered research workspace for reading, comparing, and under
 
 ## Why This Project Matters
 
-Most student RAG projects stop at basic PDF chat. DocMind AI goes further with a product-style workflow that includes:
+Most RAG projects stop at basic PDF chat. DocMind AI goes further with a product-style workflow that includes:
 
 - private workspaces
 - saved conversations
@@ -13,7 +13,7 @@ Most student RAG projects stop at basic PDF chat. DocMind AI goes further with a
 - hybrid retrieval and reranking
 - exportable summaries and research briefs
 
-That makes it a stronger portfolio project for AI engineering, backend architecture, and full-stack product development.
+That makes it a stronger project for AI engineering, backend architecture, and full-stack product development.
 
 ## Core Features
 
@@ -193,6 +193,3 @@ This project already supports the full MVP-to-advanced workflow locally:
 - team collaboration
 - mind maps and visual research workflows
 
-## License
-
-This project is currently for personal and portfolio use unless you add a license file.
